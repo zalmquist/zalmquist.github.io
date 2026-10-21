@@ -42,6 +42,13 @@ Selected Coverage
 
 <div class="media-cards">
 
+<a class="mcard" href="https://www.seattletimes.com/seattle-news/homeless/seattle-city-council-approves-rv-permit-program-stricter-parking-rules/" target="_blank" rel="noopener">
+  <img class="logo" src="https://www.google.com/s2/favicons?domain=seattletimes.com&sz=128" alt="The Seattle Times">
+  <span class="body"><span class="top"><span class="outlet">The Seattle Times</span> <span class="flag">Research cited</span></span>
+  <span class="title">Seattle City Council approves RV permit program, stricter parking rules</span>
+  <span class="date">October 2026</span></span>
+</a>
+
 <a class="mcard" href="https://www.seattletimes.com/seattle-news/homeless/number-of-homeless-native-people-in-king-county-higher-than-reported/" target="_blank" rel="noopener">
   <img class="logo" src="https://www.google.com/s2/favicons?domain=seattletimes.com&sz=128" alt="The Seattle Times">
   <span class="body"><span class="top"><span class="outlet">The Seattle Times</span> <span class="flag">Quoted</span></span>
