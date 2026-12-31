@@ -34,17 +34,18 @@ a.mcard:hover .title{text-decoration:underline;}
 .stat .num{font-size:1.9em;font-weight:800;color:#2f7d95;line-height:1;}
 .stat .lbl{display:block;margin-top:.4em;font-size:.68em;text-transform:uppercase;
   letter-spacing:.04em;color:#6f777d;font-weight:700;}
+.statnote{margin:-.7em 0 1.9em;font-size:.8em;color:#6f777d;text-align:center;font-style:italic;}
 </style>
 
 My research sits at the intersection of social network analysis, demography, and statistics, and it has drawn coverage from local, regional, and national press. Much of that attention has focused on the network-based (respondent-driven sampling) method my collaborators and I developed with the King County Regional Homelessness Authority to more accurately count people experiencing unsheltered homelessness — work that has reshaped how the region conducts its federally mandated Point-in-Time count and informed conversations about homelessness policy well beyond Washington. Reporters have also covered my work on survey methodology, data science and AI in higher education, and the use of large-scale digital and administrative data to study populations that traditional surveys often miss. The pieces below are a selection of that coverage, most recent first.
 
 <div class="stats">
-  <div class="stat"><span class="num">36</span><span class="lbl">Articles</span></div>
-  <div class="stat"><span class="num">25</span><span class="lbl">Outlets</span></div>
-  <div class="stat"><span class="num">19</span><span class="lbl">Quoted / interviewed</span></div>
-  <div class="stat"><span class="num">9</span><span class="lbl">Research cited</span></div>
-  <div class="stat"><span class="num">23</span><span class="lbl">In the last 2 years</span></div>
+  <div class="stat"><span class="num">23</span><span class="lbl">Articles</span></div>
+  <div class="stat"><span class="num">17</span><span class="lbl">Outlets</span></div>
+  <div class="stat"><span class="num">12</span><span class="lbl">Quoted / interviewed</span></div>
+  <div class="stat"><span class="num">7</span><span class="lbl">Research cited</span></div>
 </div>
+<p class="statnote">Coverage over the last two years (2025&ndash;2026).</p>
 
 <div class="pull">
 &ldquo;Because this method relies on using people's personal networks, it tends to do a very good job finding people that would otherwise be hard to reach using more typical survey methods.&rdquo;
