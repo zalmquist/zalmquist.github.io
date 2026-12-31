@@ -12,7 +12,7 @@ location: "Seattle, WA"
 
 5 Credit Lecture and Lab [Syllabus](/files/soc_225_lab_syl.pdf)
 
-Winter and Spring 2027.
+Winter 2027.
 
 Course Description
 ===
