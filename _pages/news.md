@@ -42,6 +42,27 @@ Selected Coverage
 
 <div class="media-cards">
 
+<a class="mcard" href="https://www.seattletimes.com/seattle-news/homeless/seattle-homelessness-grew-at-slower-rate-than-county-report-finds/" target="_blank" rel="noopener">
+  <img class="logo" src="https://www.google.com/s2/favicons?domain=seattletimes.com&sz=128" alt="The Seattle Times">
+  <span class="body"><span class="top"><span class="outlet">The Seattle Times</span> <span class="flag">Quoted</span></span>
+  <span class="title">Seattle homelessness grew at slower rate than county, report finds</span>
+  <span class="date">December 2026</span></span>
+</a>
+
+<a class="mcard" href="https://www.seattletimes.com/seattle-news/homeless/homeless-families-increase-as-migrants-did-so-why-not-in-king-county/" target="_blank" rel="noopener">
+  <img class="logo" src="https://www.google.com/s2/favicons?domain=seattletimes.com&sz=128" alt="The Seattle Times">
+  <span class="body"><span class="top"><span class="outlet">The Seattle Times</span> <span class="flag">Quoted</span></span>
+  <span class="title">Homeless families increase as migrants did. So why not in King County?</span>
+  <span class="date">2026</span></span>
+</a>
+
+<a class="mcard" href="https://mynorthwest.com/local/king-county-homelessness-rise/4316492" target="_blank" rel="noopener">
+  <img class="logo" src="https://www.google.com/s2/favicons?domain=mynorthwest.com&sz=128" alt="MyNorthwest">
+  <span class="body"><span class="top"><span class="outlet">MyNorthwest</span> <span class="flag">Research cited</span></span>
+  <span class="title">Data finds more King County families, children living in cars as homelessness rises</span>
+  <span class="date">2026</span></span>
+</a>
+
 <a class="mcard" href="https://www.seattletimes.com/seattle-news/homeless/seattle-city-council-approves-rv-permit-program-stricter-parking-rules/" target="_blank" rel="noopener">
   <img class="logo" src="https://www.google.com/s2/favicons?domain=seattletimes.com&sz=128" alt="The Seattle Times">
   <span class="body"><span class="top"><span class="outlet">The Seattle Times</span> <span class="flag">Research cited</span></span>
