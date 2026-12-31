@@ -63,6 +63,13 @@ Selected Coverage
   <span class="date">2026</span></span>
 </a>
 
+<a class="mcard" href="https://www.kiro7.com/news/local/data-finds-more-king-county-families-children-living-cars-homelessness-rises/HOCMKPYYRVE5PFUHMXGYV6BW7A/" target="_blank" rel="noopener">
+  <img class="logo" src="https://www.google.com/s2/favicons?domain=kiro7.com&sz=128" alt="KIRO 7">
+  <span class="body"><span class="top"><span class="outlet">KIRO 7</span> <span class="flag">Research cited</span></span>
+  <span class="title">Data finds more King County families, children living in cars as homelessness rises</span>
+  <span class="date">2026</span></span>
+</a>
+
 <a class="mcard" href="https://www.seattletimes.com/seattle-news/homeless/seattle-city-council-approves-rv-permit-program-stricter-parking-rules/" target="_blank" rel="noopener">
   <img class="logo" src="https://www.google.com/s2/favicons?domain=seattletimes.com&sz=128" alt="The Seattle Times">
   <span class="body"><span class="top"><span class="outlet">The Seattle Times</span> <span class="flag">Research cited</span></span>
@@ -89,6 +96,20 @@ Selected Coverage
   <span class="body"><span class="top"><span class="outlet">Chief Seattle Club</span> <span class="flag">Research cited</span></span>
   <span class="title">The Data Was Wrong. Here&rsquo;s What We Found.</span>
   <span class="date">Derrick Belgarde &middot; October 2026</span></span>
+</a>
+
+<a class="mcard" href="https://ictnews.org/news/northwest-bureau/new-data-shows-native-homelessness-is-three-times-higher-than-previous-count-in-king-county/" target="_blank" rel="noopener">
+  <img class="logo" src="https://www.google.com/s2/favicons?domain=ictnews.org&sz=128" alt="ICT">
+  <span class="body"><span class="top"><span class="outlet">ICT (Indian Country Today)</span> <span class="flag">Quoted</span></span>
+  <span class="title">New data shows Native homelessness is three times higher than previous count in King County</span>
+  <span class="date">October 2026</span></span>
+</a>
+
+<a class="mcard" href="https://www.underscore.news/justice/housing/new-data-shows-native-homelessness-in-king-county-three-times-higher-than-previous-count/" target="_blank" rel="noopener">
+  <img class="logo" src="https://www.google.com/s2/favicons?domain=underscore.news&sz=128" alt="Underscore Native News">
+  <span class="body"><span class="top"><span class="outlet">Underscore Native News</span> <span class="flag">Mentioned</span></span>
+  <span class="title">New data shows Native homelessness in King County three times higher than previous count</span>
+  <span class="date">October 2026</span></span>
 </a>
 
 <a class="mcard" href="https://www.buffalosfire.com/the-daily-spark/native-organizations-question-seattle-homelessness-count" target="_blank" rel="noopener">
@@ -131,6 +152,34 @@ Selected Coverage
   <span class="body"><span class="top"><span class="outlet">The Stranger</span> <span class="flag">Quoted</span></span>
   <span class="title">King County's Homelessness Crisis Worsens, But at a Slower Pace</span>
   <span class="date">Guy Oron · June 2026</span></span>
+</a>
+
+<a class="mcard" href="https://www.bizjournals.com/seattle/news/2026/06/24/king-county-homelessness-point-in-time-count.html" target="_blank" rel="noopener">
+  <img class="logo" src="https://www.google.com/s2/favicons?domain=bizjournals.com&sz=128" alt="Puget Sound Business Journal">
+  <span class="body"><span class="top"><span class="outlet">Puget Sound Business Journal</span> <span class="flag">Quoted</span></span>
+  <span class="title">King County homeless population rises as shelter beds decline</span>
+  <span class="date">Shawna De La Rosa · June 2026</span></span>
+</a>
+
+<a class="mcard" href="https://publicola.com/2026/06/23/report-homelessness-in-king-county-continues-to-grow-with-21-percent-increase-in-unsheltered-homelessness-since-2024/" target="_blank" rel="noopener">
+  <img class="logo" src="https://www.google.com/s2/favicons?domain=publicola.com&sz=128" alt="PubliCola">
+  <span class="body"><span class="top"><span class="outlet">PubliCola</span> <span class="flag">Research cited</span></span>
+  <span class="title">Report: Homelessness in King County Continues to Grow, with 21 Percent Increase in Unsheltered Homelessness Since 2024</span>
+  <span class="date">Erica C. Barnett · June 2026</span></span>
+</a>
+
+<a class="mcard" href="https://www.axios.com/local/seattle/2026/06/23/king-county-homelessness-count-2026-unsheltered-growth-point-in-time" target="_blank" rel="noopener">
+  <img class="logo" src="https://www.google.com/s2/favicons?domain=axios.com&sz=128" alt="Axios Seattle">
+  <span class="body"><span class="top"><span class="outlet">Axios Seattle</span> <span class="flag">Research cited</span></span>
+  <span class="title">King County homelessness rises 9% as unsheltered population jumps</span>
+  <span class="date">June 2026</span></span>
+</a>
+
+<a class="mcard" href="https://komonews.com/news/local/questions-mount-over-king-county-regional-homelessness-authority-native-homelessness-count-as-advocates-warn-of-flawed-data-point-in-time-count" target="_blank" rel="noopener">
+  <img class="logo" src="https://www.google.com/s2/favicons?domain=komonews.com&sz=128" alt="KOMO News">
+  <span class="body"><span class="top"><span class="outlet">KOMO News</span> <span class="flag">Research cited</span></span>
+  <span class="title">Questions mount over KCRHA's Native homelessness count as advocates warn of flawed data</span>
+  <span class="date">June 2026</span></span>
 </a>
 
 <a class="mcard" href="https://www.geekwire.com/2026/not-just-for-coders-uws-upcoming-ai-minor-will-reach-beyond-the-computer-science-school/" target="_blank" rel="noopener">
